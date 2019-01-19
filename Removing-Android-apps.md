@@ -5,8 +5,11 @@
 5.  Run the following command to uninstall the package:
     `adb shell pm uninstall --user 0 com.package.name`
 
-# adb commands
+### adb commands
 `adb shell pm list packages -f` See associated files
+
 `adb shell pm list packages -d` Only show disabled packages
+
 `adb shell pm list packages -s` Only show system packages
+
 `adb shell pm list packages -3` Only show third-party packages
