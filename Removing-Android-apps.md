@@ -5,6 +5,8 @@
 4.  Run `adb shell pm list packages` to get a list of packages on your device. See below for more options listing the packages.
 5.  Run the following command to uninstall the package:
 
+    **Be careful about the apps you remove. If you're unfamiliar about what a package does - figure it out or don't remove it.**
+
     `adb shell pm uninstall --user 0 com.package.name`
 
 ### adb commands
